@@ -24,7 +24,7 @@
 |---|---|---|
 | **[Lonestar](https://github.com/Federated-Engineers/elite-lonestar-assurance-dbt-platform)** | dbt platform on Snowflake with Terraform-managed infra and CI/CD | dbt, Snowflake, Terraform, Docker, GitHub Actions |
 | **[AcmeMart ELT](https://github.com/Taofeecoh/acmemart_v2)** | End-to-end retail ELT into a star schema with a scheduled pipeline | Airbyte, Snowflake, Tableau |
-| **[4WD Health DWH](https://github.com/Taofeecoh/nomba-engineer)** | Multi-source data warehouse with a star schema | Redshift, S3, RDS, Third-party API |
+| **[4WD Health DWH](https://github.com/Taofeecoh/nomba-engineer)** | Multi-source data warehouse with a star schema | Redshift, S3, RDS, Third-party API, Airflow|
 
 
 ## 🛠️ Tech stack
