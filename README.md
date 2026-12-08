@@ -63,9 +63,10 @@
 
 ## 🌱 Currently
 Going deeper:
-  - Kubernetes
+  - Distributed Systems: Kubernetes, Spark
+  - Kafka managed by Strimzi
   - Microsoft Fabrics
-  - Lakehouse table formats,
+  - Lakehouse table formats
 
 
 ## 📫 Reach me
